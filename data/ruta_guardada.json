@@ -1,0 +1,37 @@
+[
+  {
+    "nombre": "Parque Berrio",
+    "latitud": 6.25184,
+    "longitud": -75.56359,
+    "tiempoEstimadoLlegada": "08:00",
+    "descripcion": "Inicio de la ruta turistica."
+  },
+  {
+    "nombre": "Museo de Antioquia",
+    "latitud": 6.25305,
+    "longitud": -75.56809,
+    "tiempoEstimadoLlegada": "08:15",
+    "descripcion": "Parada cultural."
+  },
+  {
+    "nombre": "Plaza Botero",
+    "latitud": 6.25250,
+    "longitud": -75.56840,
+    "tiempoEstimadoLlegada": "08:30",
+    "descripcion": "Zona de esculturas."
+  },
+  {
+    "nombre": "Estacion Universidad",
+    "latitud": 6.26910,
+    "longitud": -75.56580,
+    "tiempoEstimadoLlegada": "09:00",
+    "descripcion": "Conexion con transporte masivo."
+  },
+  {
+    "nombre": "Jardin Botanico",
+    "latitud": 6.27055,
+    "longitud": -75.56459,
+    "tiempoEstimadoLlegada": "09:20",
+    "descripcion": "Fin de la ruta."
+  }
+]
