@@ -51,3 +51,4 @@ java -cp src Main
 El ejemplo usa una ruta turistica de Medellin con paradas como Parque Berrio, Museo de Antioquia, Plaza Botero, Estacion Universidad y Jardin Botanico.
 
 El usuario puede agregar, modificar o eliminar las paradas que desee desde el menu de consola.
+# RepositorioParadas
